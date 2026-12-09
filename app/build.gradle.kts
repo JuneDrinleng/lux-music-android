@@ -6,6 +6,11 @@ plugins {
     alias(libs.plugins.detekt)
 }
 
+val baseVersion =
+    providers.fileContents(rootProject.layout.projectDirectory.file("version.properties")).asText.map {
+        it.trim().removePrefix("stableVersion=")
+    }
+
 android {
     namespace = "cn.lux.music.android"
     compileSdk = 36
@@ -14,8 +19,8 @@ android {
         applicationId = "cn.lux.music.android"
         minSdk = 33
         targetSdk = 36
-        versionCode = 1
-        versionName = "0.1.0-dev"
+        versionCode = providers.gradleProperty("releaseVersionCode").map(String::toInt).getOrElse(1)
+        versionName = providers.gradleProperty("releaseVersionName").orElse(baseVersion.map { "$it-dev" }).get()
     }
 
     buildFeatures {
