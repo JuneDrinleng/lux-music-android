@@ -38,6 +38,7 @@ jobs:
         with:
           distribution: temurin
           java-version: '21'
+          cache: gradle
       - name: Assemble release candidate
         if: steps.plan.outputs.tag != ''
         env:
