@@ -23,12 +23,12 @@ App 内自动更新是工程骨架之后的第一个可用功能，先于本地�
 
 - **状态归属。** Compose 页面订阅只读状态并发送用户操作。Media3 播放服务拥有实时播放队列和时钟，Room 保存歌单、收藏与恢复快照。歌词跟随播放时钟。搜索来源提供歌曲元数据，自定义音源在即将播放时解析地址。
 - **原生边界。** 先在单一应用模块内按功能分包。音源脚本使用独立进程和受限宿主。用户输入、外部 API、文件及跨进程消息在入口校验。遵守 `AGENTS.md` 的三处重复门槛和最小修改规则。归档中的协议样例和测试证据可复用，业务代码按新需求逐项实现。
-- **视觉与工具链。** 浮动导航、迷你播放器和面板使用 Backdrop，歌曲列表使用普通 Compose 布局。沿用应用 ID `cn.lux.music.android` 和最低 API 33，`compileSdk` 与 `targetSdk` 以 36 为起点。若发布的 Backdrop 构件要求更高的编译 SDK，在骨架计划中单列该变更。
+- **视觉与工具链。** 浮动导航、迷你播放器和面板使用 Backdrop，歌曲列表使用普通 Compose 布局。应用 ID 为 `cn.lux.music.android`，`minSdk`、`compileSdk` 和 `targetSdk` 均为 36（Android 16）。若发布的 Backdrop 构件要求更高的编译 SDK，在骨架计划中单列该变更。
 
 ## 验证与交付
 
 - 每项功能合入前运行编译、Android Lint、格式、复杂度和相关测试。Post-edit Hook 调用同一检查入口。独立审阅仅检查本次差异中的多余判空、不可达防御和过度抽象，删减后复跑受影响的检查。
-- 首版验收覆盖 API 33 和 API 36、锁屏与通知控制、耳机断开、播放恢复、大字体和深色模式。引入 QuickJS 后检查最终 APK 的 16 KB 页兼容性。
+- 首版在自用的 Android 16（API 36）手机上验收，覆盖锁屏与通知控制、耳机断开、播放恢复、大字体和深色模式。引入 QuickJS 后检查最终 APK 的 16 KB 页兼容性。
 - 在同一台实体设备上用固定数据测量冷启动、长列表滚动和播放器转场。对照 Mobile 的可比场景，记录 Backdrop 开启前后的帧耗时。 [Android Macrobenchmark](https://developer.android.com/topic/performance/benchmarking/macrobenchmark-overview)
 
 ## 分支接续

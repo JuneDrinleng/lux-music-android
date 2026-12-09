@@ -17,7 +17,7 @@ android {
 
     defaultConfig {
         applicationId = "cn.lux.music.android"
-        minSdk = 33
+        minSdk = 36
         targetSdk = 36
         versionCode = providers.gradleProperty("releaseVersionCode").map(String::toInt).getOrElse(1)
         versionName = providers.gradleProperty("releaseVersionName").orElse(baseVersion.map { "$it-dev" }).get()
