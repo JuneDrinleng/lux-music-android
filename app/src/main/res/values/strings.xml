@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lux Music</string>
+    <string name="library">曲库</string>
+    <string name="about">关于</string>
+    <string name="library_empty">曲库为空</string>
+    <string name="nothing_playing">未在播放</string>
+</resources>

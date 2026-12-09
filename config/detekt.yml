@@ -1,0 +1,9 @@
+complexity:
+  LongMethod:
+    threshold: 75
+naming:
+  FunctionNaming:
+    ignoreAnnotated: ['Composable']
+style:
+  MagicNumber:
+    active: false

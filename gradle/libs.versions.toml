@@ -1,0 +1,23 @@
+[versions]
+agp = "8.13.2"
+kotlin = "2.3.10"
+activity = "1.12.4"
+compose = "1.10.3"
+material3 = "1.4.0"
+backdrop = "1.0.6"
+spotless = "7.2.1"
+detekt = "1.23.8"
+ktlint = "1.7.1"
+
+[libraries]
+activity-compose = { module = "androidx.activity:activity-compose", version.ref = "activity" }
+compose-foundation = { module = "androidx.compose.foundation:foundation", version.ref = "compose" }
+compose-material3 = { module = "androidx.compose.material3:material3", version.ref = "material3" }
+backdrop = { module = "io.github.kyant0:backdrop", version.ref = "backdrop" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
+kotlin-compose = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
+spotless = { id = "com.diffplug.spotless", version.ref = "spotless" }
+detekt = { id = "io.gitlab.arturbosch.detekt", version.ref = "detekt" }
