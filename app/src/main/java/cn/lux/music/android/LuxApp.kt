@@ -66,10 +66,10 @@ internal fun LuxApp() {
         bottomBar = {
             Column(
                 modifier =
-                    Modifier
-                        .windowInsetsPadding(
-                            WindowInsets.safeDrawing.only(WindowInsetsSides.Horizontal + WindowInsetsSides.Bottom),
-                        ).padding(horizontal = 16.dp, vertical = 8.dp),
+                Modifier
+                    .windowInsetsPadding(
+                        WindowInsets.safeDrawing.only(WindowInsetsSides.Horizontal + WindowInsetsSides.Bottom),
+                    ).padding(horizontal = 16.dp, vertical = 8.dp),
                 verticalArrangement = Arrangement.spacedBy(8.dp),
             ) {
                 if (selectedTab == 0) {
@@ -83,13 +83,13 @@ internal fun LuxApp() {
                         val selected = selectedTab == index
                         Box(
                             modifier =
-                                Modifier
-                                    .weight(1f)
-                                    .heightIn(min = 48.dp)
-                                    .clip(panelShape)
-                                    .background(if (selected) colors.secondaryContainer else Color.Transparent)
-                                    .selectable(selected = selected, role = Role.Tab) { selectedTab = index }
-                                    .padding(horizontal = 8.dp, vertical = 8.dp),
+                            Modifier
+                                .weight(1f)
+                                .heightIn(min = 48.dp)
+                                .clip(panelShape)
+                                .background(if (selected) colors.secondaryContainer else Color.Transparent)
+                                .selectable(selected = selected, role = Role.Tab) { selectedTab = index }
+                                .padding(horizontal = 8.dp, vertical = 8.dp),
                             contentAlignment = Alignment.Center,
                         ) {
                             Text(
@@ -104,13 +104,13 @@ internal fun LuxApp() {
     ) { padding ->
         Column(
             modifier =
-                Modifier
-                    .fillMaxSize()
-                    .layerBackdrop(backdrop)
-                    .background(Brush.verticalGradient(listOf(colors.surface, colors.secondaryContainer)))
-                    .padding(padding)
-                    .verticalScroll(rememberScrollState())
-                    .padding(24.dp),
+            Modifier
+                .fillMaxSize()
+                .layerBackdrop(backdrop)
+                .background(Brush.verticalGradient(listOf(colors.surface, colors.secondaryContainer)))
+                .padding(padding)
+                .verticalScroll(rememberScrollState())
+                .padding(24.dp),
             verticalArrangement = Arrangement.spacedBy(12.dp),
         ) {
             Text(stringResource(tabs[selectedTab]), style = MaterialTheme.typography.headlineLarge)

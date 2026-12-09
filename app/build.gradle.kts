@@ -50,7 +50,7 @@ spotless {
         )
     }
     kotlinGradle {
-        target(project.file("build.gradle.kts"), rootProject.file("settings.gradle.kts"))
+        target("build.gradle.kts")
         ktlint(libs.versions.ktlint.get())
     }
 }
