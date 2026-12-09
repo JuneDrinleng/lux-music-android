@@ -29,6 +29,7 @@
 - 本地、CI 和 Post-edit Hook 共用项目的 Gradle 检查入口。编译器负责类型检查，格式检查和静态分析负责代码风格与复杂度，Android Lint 检查平台用法。
 - 修改前按 `AGENTS.md` 提交文件清单与验证计划。检查通过后，独立审阅本次 diff 的冗余判空、不可达防御与过度抽象，删减后复跑受影响的检查。
 - 在 `dev` 提交并推送已验证的改动。功能通过检查后经 PR 合入 `main`，交付记录列出实际运行的检查和仍待验证的行为。
+- 每个完成的功能由 `dev` 的发布工作流在 GitHub Releases 发布一个签名开发预发行版。
 
 参考 [Google 代码审查标准](https://google.github.io/eng-practices/review/reviewer/standard.html) 和 [Codex Hooks](https://developers.openai.com/codex/hooks)。
 
@@ -38,5 +39,6 @@
 - 播放与系统交互变更要在设备或模拟器上验证对应操作。将构建、静态检查和实际运行的结果分别记录。
 - 首个功能是 App 内自动更新。自动检查对应渠道，有新版时提示，用户确认下载后交给 Android 系统安装器。
 - 更新验收使用两个包名和签名一致、版本号递增的 APK 验证前向升级，并验证不匹配的签名和旧版本会被拒绝。
+- 首次交付自动更新时，把首个包含更新功能的开发版作为基线，以相邻的下一个开发版作为应用内升级目标。
 
 参考 [Android 应用质量指南](https://developer.android.com/docs/quality-guidelines/core-app-quality) 和 [Android Macrobenchmark](https://developer.android.com/topic/performance/benchmarking/macrobenchmark-overview)。
