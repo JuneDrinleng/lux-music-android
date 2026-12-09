@@ -42,9 +42,15 @@ kotlin {
 
 dependencies {
     implementation(libs.activity.compose)
+    implementation(libs.core)
+    implementation(libs.lifecycle.runtime.compose)
+    implementation(libs.lifecycle.viewmodel.compose)
+    implementation(libs.coroutines.android)
     implementation(libs.compose.foundation)
     implementation(libs.compose.material3)
     implementation(libs.backdrop)
+    testImplementation(libs.junit)
+    testImplementation(libs.json.jvm)
 }
 
 spotless {
@@ -68,5 +74,5 @@ detekt {
 tasks.register("verify") {
     group = "verification"
     description = "Check formatting, complexity, Android Lint, and the debug APK."
-    dependsOn("spotlessCheck", "detekt", "lintDebug", "assembleDebug")
+    dependsOn("spotlessCheck", "detekt", "testDebugUnitTest", "lintDebug", "assembleDebug")
 }

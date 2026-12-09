@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:scaleX="0.08"
+        android:scaleY="0.08"
+        android:translateX="3.84"
+        android:translateY="3.52">
+        <path
+            android:fillColor="#000000"
+            android:fillType="evenOdd"
+            android:pathData="M305 599C319 617 329 636 336 663L374 843C380 871 401 886 426 884C455 882 476 855 470 825L431 635Z M414 773C420 771 425 775 426 781L434 817C435 823 431 828 425 829C419 831 414 827 413 821L405 785C404 779 408 774 414 773Z" />
+        <path
+            android:fillColor="#000000"
+            android:fillType="evenOdd"
+            android:pathData="M540 501C526 457 497 427 461 402C410 368 358 372 319 406C283 437 262 477 264 519C266 567 294 605 338 632C375 654 416 663 456 657Z M331 438C338 431 349 432 356 439L408 488C415 495 415 507 408 514C401 522 390 520 383 513L332 464C325 457 324 446 331 438Z" />
+        <path
+            android:fillColor="#000000"
+            android:pathData="M540 500C568 508 589 527 598 554C610 588 596 615 577 644C560 670 535 681 508 679C488 677 471 668 456 657C432 635 433 606 441 577C452 541 487 498 540 500Z" />
+        <group
+            android:pivotX="627"
+            android:scaleX="-1">
+            <path
+                android:fillColor="#000000"
+                android:fillType="evenOdd"
+                android:pathData="M305 599C319 617 329 636 336 663L374 843C380 871 401 886 426 884C455 882 476 855 470 825L431 635Z M414 773C420 771 425 775 426 781L434 817C435 823 431 828 425 829C419 831 414 827 413 821L405 785C404 779 408 774 414 773Z" />
+            <path
+                android:fillColor="#000000"
+                android:fillType="evenOdd"
+                android:pathData="M540 501C526 457 497 427 461 402C410 368 358 372 319 406C283 437 262 477 264 519C266 567 294 605 338 632C375 654 416 663 456 657Z M331 438C338 431 349 432 356 439L408 488C415 495 415 507 408 514C401 522 390 520 383 513L332 464C325 457 324 446 331 438Z" />
+            <path
+                android:fillColor="#000000"
+                android:pathData="M540 500C568 508 589 527 598 554C610 588 596 615 577 644C560 670 535 681 508 679C488 677 471 668 456 657C432 635 433 606 441 577C452 541 487 498 540 500Z" />
+        </group>
+    </group>
+</vector>

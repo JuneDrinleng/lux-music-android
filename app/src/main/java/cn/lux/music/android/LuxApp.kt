@@ -36,14 +36,22 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.unit.dp
+import cn.lux.music.android.update.UpdateAction
+import cn.lux.music.android.update.UpdateSection
+import cn.lux.music.android.update.UpdateState
 import com.kyant.backdrop.backdrops.layerBackdrop
 import com.kyant.backdrop.backdrops.rememberLayerBackdrop
 import com.kyant.backdrop.drawBackdrop
 import com.kyant.backdrop.effects.blur
 import com.kyant.backdrop.effects.lens
 
+private val appTabs = listOf(R.string.library, R.string.about)
+
 @Composable
-internal fun LuxApp() {
+internal fun LuxApp(
+    updateState: UpdateState,
+    onUpdateAction: (UpdateAction) -> Unit,
+) {
     val colors = MaterialTheme.colorScheme
     val backdrop = rememberLayerBackdrop()
     val panelShape = RoundedCornerShape(24.dp)
@@ -58,7 +66,6 @@ internal fun LuxApp() {
             onDrawSurface = { drawRect(colors.surface.copy(alpha = 0.76f)) },
         )
     var selectedTab by rememberSaveable { mutableIntStateOf(0) }
-    val tabs = listOf(R.string.library, R.string.about)
     BackHandler(enabled = selectedTab != 0) { selectedTab = 0 }
 
     Scaffold(
@@ -79,7 +86,7 @@ internal fun LuxApp() {
                     )
                 }
                 Row(glassPanel.selectableGroup().padding(4.dp)) {
-                    tabs.forEachIndexed { index, tab ->
+                    appTabs.forEachIndexed { index, tab ->
                         val selected = selectedTab == index
                         Box(
                             modifier =
@@ -113,8 +120,9 @@ internal fun LuxApp() {
                 .padding(24.dp),
             verticalArrangement = Arrangement.spacedBy(12.dp),
         ) {
-            Text(stringResource(tabs[selectedTab]), style = MaterialTheme.typography.headlineLarge)
+            Text(stringResource(appTabs[selectedTab]), style = MaterialTheme.typography.headlineLarge)
             Text(stringResource(if (selectedTab == 0) R.string.library_empty else R.string.app_name))
+            UpdateSection(state = updateState, showControls = selectedTab == 1, onAction = onUpdateAction)
         }
     }
 }
