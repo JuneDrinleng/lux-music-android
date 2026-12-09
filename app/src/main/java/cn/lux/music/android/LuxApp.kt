@@ -44,6 +44,7 @@ import com.kyant.backdrop.backdrops.rememberLayerBackdrop
 import com.kyant.backdrop.drawBackdrop
 import com.kyant.backdrop.effects.blur
 import com.kyant.backdrop.effects.lens
+import com.kyant.backdrop.effects.vibrancy
 
 private val appTabs = listOf(R.string.library, R.string.about)
 
@@ -53,6 +54,7 @@ internal fun LuxApp(
     onUpdateAction: (UpdateAction) -> Unit,
 ) {
     val colors = MaterialTheme.colorScheme
+    val safeDrawing = WindowInsets.safeDrawing
     val backdrop = rememberLayerBackdrop()
     val panelShape = RoundedCornerShape(24.dp)
     val glassPanel =
@@ -60,23 +62,23 @@ internal fun LuxApp(
             backdrop = backdrop,
             shape = { panelShape },
             effects = {
-                blur(6.dp.toPx())
-                lens(12.dp.toPx(), 20.dp.toPx())
+                vibrancy()
+                blur(4.dp.toPx())
+                lens(16.dp.toPx(), 32.dp.toPx())
             },
-            onDrawSurface = { drawRect(colors.surface.copy(alpha = 0.76f)) },
+            onDrawSurface = { drawRect(colors.surface.copy(alpha = 0.38f)) },
         )
     var selectedTab by rememberSaveable { mutableIntStateOf(0) }
     BackHandler(enabled = selectedTab != 0) { selectedTab = 0 }
 
     Scaffold(
-        contentWindowInsets = WindowInsets.safeDrawing,
+        contentWindowInsets = safeDrawing,
         bottomBar = {
             Column(
                 modifier =
                 Modifier
-                    .windowInsetsPadding(
-                        WindowInsets.safeDrawing.only(WindowInsetsSides.Horizontal + WindowInsetsSides.Bottom),
-                    ).padding(horizontal = 16.dp, vertical = 8.dp),
+                    .windowInsetsPadding(safeDrawing.only(WindowInsetsSides.Horizontal + WindowInsetsSides.Bottom))
+                    .padding(horizontal = 16.dp, vertical = 8.dp),
                 verticalArrangement = Arrangement.spacedBy(8.dp),
             ) {
                 if (selectedTab == 0) {
@@ -94,15 +96,12 @@ internal fun LuxApp(
                                 .weight(1f)
                                 .heightIn(min = 48.dp)
                                 .clip(panelShape)
-                                .background(if (selected) colors.secondaryContainer else Color.Transparent)
+                                .background(if (selected) colors.primary.copy(alpha = 0.14f) else Color.Transparent)
                                 .selectable(selected = selected, role = Role.Tab) { selectedTab = index }
                                 .padding(horizontal = 8.dp, vertical = 8.dp),
                             contentAlignment = Alignment.Center,
                         ) {
-                            Text(
-                                text = stringResource(tab),
-                                color = if (selected) colors.onSecondaryContainer else colors.onSurface,
-                            )
+                            Text(stringResource(tab))
                         }
                     }
                 }
@@ -114,9 +113,10 @@ internal fun LuxApp(
             Modifier
                 .fillMaxSize()
                 .layerBackdrop(backdrop)
-                .background(Brush.verticalGradient(listOf(colors.surface, colors.secondaryContainer)))
-                .padding(padding)
+                .background(Brush.linearGradient(listOf(colors.surface, colors.primaryContainer)))
+                .windowInsetsPadding(safeDrawing.only(WindowInsetsSides.Horizontal + WindowInsetsSides.Top))
                 .verticalScroll(rememberScrollState())
+                .padding(bottom = padding.calculateBottomPadding())
                 .padding(24.dp),
             verticalArrangement = Arrangement.spacedBy(12.dp),
         ) {
