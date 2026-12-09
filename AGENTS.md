@@ -5,6 +5,7 @@
 - 用中文沟通和编写说明。原生 Android 使用 Kotlin 与 Jetpack Compose。
 - 以 Lux Music Mobile 的实际行为为功能参考，以 Kyant Backdrop 为液态玻璃视觉方向。
 - `archive` 保存上一版项目。旧 HTML 和旧设计文档作为历史参考。主应用采用原生界面。
+- 架构、界面和交付按 [工程规范](docs/ENGINEERING.md) 执行。
 
 ## 分支流程
 
