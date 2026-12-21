@@ -1,6 +1,7 @@
 [versions]
 agp = "8.13.2"
 kotlin = "2.3.10"
+ksp = "2.3.10"
 activity = "1.12.4"
 core = "1.17.0"
 lifecycle = "2.10.0"
@@ -9,7 +10,11 @@ junit = "4.13.2"
 json = "20240303"
 compose = "1.10.3"
 material3 = "1.4.0"
+materialIconsExtended = "1.7.8"
 backdrop = "1.0.6"
+media3 = "1.10.1"
+room = "2.8.5"
+coil = "3.4.0"
 spotless = "7.2.1"
 detekt = "1.23.8"
 ktlint = "1.7.1"
@@ -24,11 +29,20 @@ junit = { module = "junit:junit", version.ref = "junit" }
 json-jvm = { module = "org.json:json", version.ref = "json" }
 compose-foundation = { module = "androidx.compose.foundation:foundation", version.ref = "compose" }
 compose-material3 = { module = "androidx.compose.material3:material3", version.ref = "material3" }
+material-icons-extended = { module = "androidx.compose.material:material-icons-extended", version.ref = "materialIconsExtended" }
 backdrop = { module = "io.github.kyant0:backdrop", version.ref = "backdrop" }
+media3-exoplayer = { module = "androidx.media3:media3-exoplayer", version.ref = "media3" }
+media3-session = { module = "androidx.media3:media3-session", version.ref = "media3" }
+media3-common = { module = "androidx.media3:media3-common", version.ref = "media3" }
+room-runtime = { module = "androidx.room:room-runtime", version.ref = "room" }
+room-ktx = { module = "androidx.room:room-ktx", version.ref = "room" }
+room-compiler = { module = "androidx.room:room-compiler", version.ref = "room" }
+coil-compose = { module = "io.coil-kt.coil3:coil-compose", version.ref = "coil" }
 
 [plugins]
 android-application = { id = "com.android.application", version.ref = "agp" }
 kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
 kotlin-compose = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
+ksp = { id = "com.google.devtools.ksp", version.ref = "ksp" }
 spotless = { id = "com.diffplug.spotless", version.ref = "spotless" }
 detekt = { id = "io.gitlab.arturbosch.detekt", version.ref = "detekt" }

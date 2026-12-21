@@ -2,34 +2,116 @@
 <resources>
     <string name="app_name">Lux Music</string>
     <string name="tab_home">首页</string>
+    <string name="tab_hall">乐馆</string>
+    <string name="tab_radar">雷达</string>
+    <string name="tab_me">我的</string>
     <string name="tab_playlist">歌单</string>
     <string name="tab_settings">设置</string>
-    <string name="eyebrow_home">HOME · LUX MUSIC</string>
-    <string name="eyebrow_playlist">PLAYLIST · LUX MUSIC</string>
-    <string name="eyebrow_settings">SETTINGS · LUX MUSIC</string>
-    <string name="home_greeting">你好</string>
-    <string name="home_subtitle">液态玻璃界面已就绪，向下滚动查看底栏折射效果</string>
-    <string name="home_section_discover">发现</string>
-    <string name="home_section_recent">最近播放</string>
-    <string name="home_empty_track">待接入曲目 %1$d</string>
-    <string name="library_empty">曲库为空</string>
-    <string name="playlist_section_quick">快捷入口</string>
+
+    <string name="home_sub_rec">推荐</string>
+    <string name="home_sub_chart">排行</string>
+    <string name="home_sub_noise">白噪音</string>
+    <string name="home_sub_radar">雷达</string>
+    <string name="home_greeting_user">Hi 本地用户</string>
+    <string name="home_search_hint">搜索本地曲库或歌曲</string>
+    <string name="home_hero_guess">猜你喜欢</string>
+    <string name="home_hero_guess_sub">红心推荐 · 听懂你的口味</string>
+    <string name="home_hero_daily">每日 30 首</string>
+    <string name="home_hero_daily_sub">本地曲库 · 专属更新</string>
+    <string name="home_hero_million">百万收藏</string>
+    <string name="home_hero_million_sub">精选相似好歌</string>
+    <string name="home_section_playlists">宝藏歌单 · 精选推荐</string>
+    <string name="home_section_listening">大家都在听</string>
+    <string name="home_swipe_more">左滑更多</string>
+    <string name="home_play_all">播放</string>
+    <string name="home_more">更多</string>
+    <string name="home_empty_title">开启你的本地音乐</string>
+    <string name="home_empty_desc">前往本地歌曲扫描音频，即刻享受液态玻璃播放体验</string>
+    <string name="home_empty_cta">扫描本地歌曲</string>
+
+    <string name="hall_title">乐馆</string>
+    <string name="hall_shortcut_chart">排行</string>
+    <string name="hall_shortcut_playlist">歌单</string>
+    <string name="hall_shortcut_radio">电台</string>
+    <string name="hall_shortcut_new">新歌</string>
+    <string name="hall_shortcut_local">本地</string>
+    <string name="hall_section_peak">巅峰榜</string>
+    <string name="hall_all_charts">全部榜单</string>
+    <string name="hall_chart_hot">热歌榜</string>
+    <string name="hall_chart_soar">飙升榜</string>
+    <string name="hall_chart_new">新歌榜</string>
+    <string name="hall_section_new">新歌速递</string>
+    <string name="hall_empty_tracks">扫描本地音频后，新歌与曲库推荐将自动填充</string>
+
+    <string name="radar_title">雷达</string>
+    <string name="radar_listen_together">一起听 · 同步房间</string>
+    <string name="radar_listen_desc">实时共享进度与歌单，支持邀请码</string>
+    <string name="radar_create_room">创建房间</string>
+    <string name="radar_noise_title">白噪音混音</string>
+    <string name="radar_noise_desc">可与歌曲同时播放，独立调音量</string>
+    <string name="radar_noise_active_count">%1$d 个开启</string>
+
+    <string name="me_local_user">本地用户</string>
+    <string name="me_sync_idle">未同步</string>
+    <string name="me_stats_summary">最近播放 %1$d 首 · %2$d 首喜欢</string>
+    <string name="me_asset_love">喜欢</string>
+    <string name="me_asset_local">本地</string>
+    <string name="me_asset_download">下载</string>
+    <string name="me_asset_recent">最近</string>
+    <string name="me_tab_mine">自建歌单 %1$d</string>
+    <string name="me_tab_fav">收藏歌单 %1$d</string>
+    <string name="me_create_playlist">新建歌单</string>
+    <string name="me_playlist_name_hint">输入歌单名称</string>
+    <string name="me_fav_empty_title">暂无收藏歌单</string>
+    <string name="me_fav_empty_desc">在线导入与同步歌单将在后续阶段接入</string>
+
     <string name="playlist_liked">我喜欢</string>
     <string name="playlist_default">默认列表</string>
-    <string name="playlist_zero_tracks">0 首歌曲</string>
-    <string name="playlist_section_custom">自建歌单</string>
+    <string name="playlist_track_count">%1$d 首歌曲</string>
     <string name="playlist_empty_title">暂无自建歌单</string>
-    <string name="playlist_empty_desc">接入本地曲库和同步后将在此显示</string>
-    <string name="settings_local_user">本地用户</string>
+    <string name="playlist_empty_desc">点击右上角加号创建你的专属歌单</string>
+
+    <string name="local_songs_title">本地歌曲</string>
+    <string name="local_songs_unit">首本地音频</string>
+    <string name="local_songs_play_all">全部播放</string>
+    <string name="local_songs_shuffle">随机播放</string>
+    <string name="local_songs_rescan">重新扫描</string>
+    <string name="local_songs_permission_title">需要音频读取权限</string>
+    <string name="local_songs_permission_desc">授权访问设备音频文件后，即可扫描并播放本地音乐</string>
+    <string name="local_songs_grant_permission">授权读取音频</string>
+    <string name="local_songs_empty_title">未发现本地歌曲</string>
+    <string name="local_songs_empty_desc">请确认设备中有音频文件，或点击上方重新扫描</string>
+
+    <string name="playlist_detail_play_all">全部播放</string>
+    <string name="playlist_detail_shuffle">随机播放</string>
+    <string name="playlist_detail_rename">重命名歌单</string>
+    <string name="playlist_detail_delete">删除歌单</string>
+    <string name="playlist_detail_delete_confirm">确定要删除歌单「%1$s」吗？其中的曲目不会被从设备删除。</string>
+    <string name="playlist_detail_empty">歌单暂无歌曲</string>
+    <string name="playlist_detail_empty_desc">可从本地曲库或播放器将喜欢的歌曲添加到此歌单</string>
+
+    <string name="search_hint">搜索歌曲、歌手或专辑</string>
+    <string name="search_cancel">取消</string>
+    <string name="search_empty">未找到匹配的本地曲目</string>
+    <string name="search_online_hint">在线音源搜索将在第 3 阶段接入，当前仅展示本地曲库匹配结果</string>
+
+    <string name="settings_title">设置</string>
     <string name="settings_local_signature">这台手机上的音乐空间</string>
-    <string name="settings_sync_idle">未同步</string>
-    <string name="settings_section_appearance">外观</string>
-    <string name="settings_section_playback">搜索与播放</string>
-    <string name="settings_source_title">音源管理</string>
-    <string name="settings_source_subtitle">将在在线播放阶段接入自定义音源</string>
-    <string name="settings_section_about">关于</string>
+    <string name="settings_section_appearance">外观主题</string>
+    <string name="settings_section_playback">音源与同步</string>
+    <string name="settings_source_title">自定义音源管理</string>
+    <string name="settings_source_subtitle">将在第 3 阶段接入自定义音源脚本</string>
+    <string name="settings_sync_title">LX v4 / Lux 账号同步</string>
+    <string name="settings_sync_subtitle">未同步 · 将在后续阶段接入云端同步</string>
+    <string name="settings_section_about">关于与更新</string>
+
     <string name="nothing_playing">未在播放</string>
     <string name="player_ready_hint">Lux Music · 液态玻璃</string>
+    <string name="recent_sheet_title">最近播放</string>
+    <string name="batch3_notice">在线曲库与自定义音源将在第 3 阶段接入</string>
+    <string name="batch4_notice">LX v4 与账号同步将在第 4 阶段接入</string>
+    <string name="batch5_notice">该功能将在第 5 阶段接入</string>
+
     <string name="update_check">检查更新</string>
     <string name="update_checking">正在检查更新</string>
     <string name="update_current">已是最新版本</string>

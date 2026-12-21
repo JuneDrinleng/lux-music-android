@@ -16,16 +16,32 @@ object LuxDimens {
     val settingRowMinHeight = 62.dp
     val optionRowMinHeight = 58.dp
     val iconBlock = 34.dp
+    val playerButtonTap = 48.dp
     val dockBottomClearance = 168.dp
 }
 
 object LuxType {
+    val displayNum =
+        TextStyle(
+            fontSize = 56.sp,
+            lineHeight = 56.sp,
+            fontWeight = FontWeight.ExtraBold,
+            letterSpacing = (-2).sp,
+            fontFeatureSettings = "tnum",
+        )
     val h1 =
         TextStyle(
             fontSize = 40.sp,
             lineHeight = 44.sp,
             fontWeight = FontWeight.ExtraBold,
             letterSpacing = (-1).sp,
+        )
+    val titleLarge =
+        TextStyle(
+            fontSize = 32.sp,
+            lineHeight = 38.sp,
+            fontWeight = FontWeight.ExtraBold,
+            letterSpacing = (-0.8).sp,
         )
     val h2 =
         TextStyle(
@@ -72,6 +88,13 @@ object LuxType {
             fontSize = 12.sp,
             lineHeight = 16.sp,
             fontWeight = FontWeight.Normal,
+        )
+    val timecode =
+        TextStyle(
+            fontSize = 11.sp,
+            lineHeight = 14.sp,
+            fontWeight = FontWeight.SemiBold,
+            fontFeatureSettings = "tnum",
         )
     val tab =
         TextStyle(

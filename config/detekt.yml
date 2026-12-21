@@ -1,6 +1,8 @@
 complexity:
   LongMethod:
     threshold: 75
+  LongParameterList:
+    ignoreAnnotated: ['Composable']
 naming:
   FunctionNaming:
     ignoreAnnotated: ['Composable']
