@@ -1,10 +1,35 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Lux Music</string>
-    <string name="library">曲库</string>
-    <string name="about">关于</string>
+    <string name="tab_home">首页</string>
+    <string name="tab_playlist">歌单</string>
+    <string name="tab_settings">设置</string>
+    <string name="eyebrow_home">HOME · LUX MUSIC</string>
+    <string name="eyebrow_playlist">PLAYLIST · LUX MUSIC</string>
+    <string name="eyebrow_settings">SETTINGS · LUX MUSIC</string>
+    <string name="home_greeting">你好</string>
+    <string name="home_subtitle">液态玻璃界面已就绪，向下滚动查看底栏折射效果</string>
+    <string name="home_section_discover">发现</string>
+    <string name="home_section_recent">最近播放</string>
+    <string name="home_empty_track">待接入曲目 %1$d</string>
     <string name="library_empty">曲库为空</string>
+    <string name="playlist_section_quick">快捷入口</string>
+    <string name="playlist_liked">我喜欢</string>
+    <string name="playlist_default">默认列表</string>
+    <string name="playlist_zero_tracks">0 首歌曲</string>
+    <string name="playlist_section_custom">自建歌单</string>
+    <string name="playlist_empty_title">暂无自建歌单</string>
+    <string name="playlist_empty_desc">接入本地曲库和同步后将在此显示</string>
+    <string name="settings_local_user">本地用户</string>
+    <string name="settings_local_signature">这台手机上的音乐空间</string>
+    <string name="settings_sync_idle">未同步</string>
+    <string name="settings_section_appearance">外观</string>
+    <string name="settings_section_playback">搜索与播放</string>
+    <string name="settings_source_title">音源管理</string>
+    <string name="settings_source_subtitle">将在在线播放阶段接入自定义音源</string>
+    <string name="settings_section_about">关于</string>
     <string name="nothing_playing">未在播放</string>
+    <string name="player_ready_hint">Lux Music · 液态玻璃</string>
     <string name="update_check">检查更新</string>
     <string name="update_checking">正在检查更新</string>
     <string name="update_current">已是最新版本</string>
